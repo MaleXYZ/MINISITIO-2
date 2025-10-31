@@ -1,0 +1,145 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: cornflowerblue;
+  background-color:antiquewhite;
+  line-height: 1.6;
+  background-image: url("https://www.google.com/imgres?q=arte%20en%20el%20cafe&imgurl=https%3A%2F%2Fwww.cafesaula.com%2Fblog%2Fwp-content%2Fuploads%2F2019%2F07%2FCups-of-coffee-with-beautiful-latte-art.jpg&imgrefurl=https%3A%2F%2Fwww.cafesaula.com%2Fblog%2Fdescobreix-dues-tecniques-per-a-fer-latte-art%2F&docid=l_Vk4Txk4K0u3M&tbnid=39BRH5yhggSRaM&vet=12ahUKEwiusOW__82QAxVGSTABHav8JHMQM3oECBsQAA..i&w=711&h=474&hcb=2&ved=2ahUKEwiusOW__82QAxVGSTABHav8JHMQM3oECBsQAA");
+}
+
+/* Containers */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+  background-color: #4a2f2f;
+  color: #fff;
+  text-align: center;
+  padding: 32px 0;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Hero */
+.hero {
+  padding: 64px 0;
+  background-color: #fff;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  margin-bottom: 16px;
+  color: #4a2f2f;
+}
+
+.hero-content p {
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #d9a15d;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #c2894c;
+}
+
+/* Full image section */
+.full-image {
+  margin: 64px 0;
+}
+
+.full-image img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Three columns */
+.three-columns {
+  padding: 64px 0;
+  background-color: #f7f5f3;
+}
+
+.columns-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  text-align: center;
+}
+
+.column h3 {
+  font-size: 1.4rem;
+  color: #4a2f2f;
+  margin-bottom: 16px;
+}
+
+.column p {
+  font-size: 1rem;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #4a2f2f;
+  color: #fff;
+  padding: 32px 0;
+}
+
+.footer-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-logo img {
+  height: 48px;
+}
+
+.footer-icons a img {
+  height: 32px;
+  margin: 0 8px;
+}
+
+.footer-icons a:hover img {
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
